@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f2f7;
+  --tint: #e9dde9;
+  --ink: #3e2b42;
+  --soft: #563c5c;
+  --accent: #563c5c;
+  --thistle: #d8bfd8;
+  --line: rgb(86 60 92 / 0.2);
+  color-scheme: light;
+}
+.dark {
+  --paper: #241927;
+  --tint: #3e2b42;
+  --ink: #f7f2f7;
+  --soft: #d8bfd8;
+  --accent: #d8bfd8;
+  --line: rgb(216 191 216 / 0.2);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-tint: var(--tint);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-accent: var(--accent);
+  --color-thistle: var(--thistle);
+  --color-line: var(--line);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); line-height: 1.65; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.05; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: #d8bfd8; color: #3e2b42; }
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 border border-accent px-5 py-2.5 text-sm font-medium transition-colors duration-300;
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .h2 { @apply text-[clamp(2.4rem,6vw,4.25rem)] tracking-tight; }
+  .btn-solid { @apply btn bg-accent text-paper hover:bg-ink; }
+  .btn-line { @apply btn text-ink hover:bg-tint; }
+  .link { @apply inline-flex items-center gap-1.5 text-sm font-medium underline decoration-line decoration-1 underline-offset-[6px] transition-colors hover:decoration-accent; }
+  .field { @apply w-full border-0 border-b border-line bg-transparent py-3 text-base outline-none transition-colors focus:border-accent aria-[invalid=true]:border-b-2 aria-[invalid=true]:border-accent; }
+}
+
+.marquee-track { animation: marquee 45s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.art-scan { animation: scan 5s ease-in-out infinite alternate; }
+@keyframes scan { to { transform: translateY(220px); } }
+.art-blink { animation: blink 3s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: 0.2; } }
+.art-wave { transform-box: fill-box; transform-origin: center; animation: wave 1.8s ease-in-out infinite; }
+@keyframes wave { 50% { transform: scaleY(0.45); } }
+.art-trace { stroke-dasharray: 260; animation: trace 4s ease-in-out infinite; }
+@keyframes trace { from { stroke-dashoffset: 260; } 60%, to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track, .art-scan, .art-blink, .art-wave, .art-trace { animation: none !important; }
+  .marquee { overflow-x: auto; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
