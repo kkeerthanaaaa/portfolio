@@ -1,6 +1,6 @@
 # Keerthana K.
 
-**AI & Machine Learning Engineer | Applied NLP | LLM & Retrieval Systems**
+**Aspiring AI & Machine Learning Engineer | Applied NLP | LLM & Retrieval Systems**
 
 ### [View my portfolio →](https://portfolio-kkeerthana.vercel.app/)
 
