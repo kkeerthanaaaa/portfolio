@@ -1,42 +1,70 @@
-# Keerthana K. — Portfolio
+# Keerthana K.
 
-React, TypeScript, Vite, Tailwind CSS, Framer Motion and Lucide icons. No backend.
+**AI & Machine Learning Engineer | Applied NLP | LLM & Retrieval Systems**
 
-## Run locally
-Needs Node.js 22.12 or newer.
+### [View my portfolio →](https://portfolio-kkeerthana.vercel.app/)
 
-    npm install
-    npm run dev        # http://localhost:5173
-    npm run build      # type-check and build into dist/
-    npm run preview    # serve the built site
+[LinkedIn](https://www.linkedin.com/in/keerthana-k-177890332/) · [GitHub](https://github.com/kkeerthanaaaa) · [LeetCode](https://leetcode.com/u/2411021061431k) · [Email](mailto:helloimkeerthana@gmail.com)
 
-## Updating
-- **Resume:** replace `src/assets/Keerthana-K-Resume.pdf`. It includes your phone number; upload a copy without it if you would rather not publish it.
-- **Photo (optional):** add `public/me.jpg` and set `photoFile: 'me.jpg'` in `src/data/site.ts`.
+---
 
-## Editing content
-- `src/data/site.ts`: profile, experience, certifications, skills
-- `src/data/projects.ts`: featured case studies and the All Projects list
-- `src/index.css`: colours and fonts
+## About me
 
-## Contact form
-By default it opens a pre-filled draft in the visitor's email app. To deliver messages from the page,
-create a form at a service such as Formspree and set, in `.env.local` or your host's settings:
+I'm a B.Tech Artificial Intelligence & Machine Learning student at Alliance University, Bengaluru (2024–2028, CGPA 8.9/10). I like taking a model all the way to something a person can use.
 
-    VITE_FORM_ENDPOINT=https://formspree.io/f/your-id
+My work sits where language meets retrieval: sentiment and emotion analysis for Indian regional languages, and applications that answer questions from documents or a codebase. I also enjoy the backend work around them, such as APIs and data models.
 
-Then rebuild and send yourself a test message. The endpoint is visible in the built site, so use one
-designed to be public; never put a secret key in a `VITE_` variable.
+I'm interested in applied LLM research, multilingual NLP and postgraduate study, and I'm open to internship and placement opportunities.
 
-## Deploy
-**Vercel:** push this folder to a GitHub repository, choose *Add New → Project*, import it, keep the
-Vite defaults and deploy. `vercel.json` makes page refreshes work.
+## Featured work
 
-**Netlify:** import the repository with build command `npm run build` and publish directory `dist`.
-`public/_redirects` handles page refreshes.
+### [Multilingual Regional Sentiment & Emotion Analysis](https://github.com/kkeerthanaaaa/Multilingual-Sentiment-Analysis)
+Text and speech analysis centred on Tulu, Assamese, Konkani, Santali, Bodo, Bhojpuri and Dogri.
 
-After deploying, add your real address to `index.html` as `<link rel="canonical">` and `og:url`.
-An `og:image` (1200 × 630) will improve link previews.
+- 87.75% three-class text accuracy (0.81 macro F1) and 83.9% emotion accuracy (0.66 macro F1) on 1,404 held-out samples
+- The data leans toward better-resourced languages, so scores for some target languages are not yet reliable
 
-## Single-file preview
-`npm run build:single` writes `dist-single/index.html`, which opens directly in a browser.
+`XLM-RoBERTa` `PyTorch` `Scikit-learn` `XLS-R` `openSMILE` `FastAPI`
+
+### [Codebase RAG](https://github.com/kkeerthanaaaa/Codebase-RAG)
+Ask where something is implemented and get an answer that cites files and line ranges, with models running locally.
+
+`FastAPI` `tree-sitter` `FAISS` `Sentence Transformers` `Ollama` `SQLite`
+
+### [DocIntel](https://github.com/kkeerthanaaaa/Intelligent-Document-Processing-)
+Turns PDFs and scans into editable text, tables and fields, with a human review step. Co-authored with Akash T.
+
+`Python` `FastAPI` `Tesseract` `OpenCV` `pdfplumber` `SQLite`
+
+## Experience
+
+- **Industry Internship Programme**, CoE Computer Vision, Alliance University (Jul–Aug 2026): built an offline OpenCV prototype for pothole and road-crack detection.
+- **Sustainable AI Intern**, 1M1B with IBM SkillsBuild & AICTE (Dec 2025–Jan 2026): built and debugged AI models for UN Sustainable Development Goal use cases.
+
+## Skills
+
+| Area | Tools and topics |
+|---|---|
+| Programming | Python, C++, C, Java, SQL |
+| Machine learning | PyTorch, Scikit-learn, feature engineering, model evaluation |
+| NLP | Hugging Face, XLM-RoBERTa, IndicBERT, XLS-R, NER, Sentence Transformers |
+| LLM & retrieval | RAG, semantic search, embeddings, FAISS, pgvector |
+| Backend & data | FastAPI, REST APIs, PostgreSQL, SQLAlchemy, Pandas, NumPy, OpenCV |
+
+## Certifications
+
+Oracle Agentic AI and OCI 2025 AI Foundations Associate · Google AI Professional Certificate · Google Data Analytics · HackerRank Python and C++ Gold · NPTEL DSA, Database Management Systems and Cryptography
+
+---
+
+<details>
+<summary>About this website</summary>
+
+Built with React, TypeScript, Vite, Tailwind CSS and Framer Motion. To run it locally (Node.js 22.12 or newer):
+
+```bash
+npm install
+npm run dev
+```
+
+</details>
